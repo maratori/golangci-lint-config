@@ -239,9 +239,6 @@ linters:
       check:
         - switch
         - mapliteral
-      # Disregard enumerated constants that are declared using bitwise operators (& | ^ &^ << >>) in their values.
-      # Default: false
-      disregard-constants-bitwise: true
 
     exhaustruct_v5:
       # List of regular expressions to match type names that should be skipped from checking.
